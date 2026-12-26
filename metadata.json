@@ -1,0 +1,6 @@
+{
+  "name": "ST-901 Track",
+  "description": "Personal Android GPS tracker companion for SinoTrack ST-901 with SMS commands, reply parser, OpenStreetMap live view, route history, and optional Traccar server sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

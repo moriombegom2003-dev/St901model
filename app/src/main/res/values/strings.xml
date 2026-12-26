@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ST-901 Track</string>
+    <string name="tab_map">ম্যাপ</string>
+    <string name="tab_history">হিস্টোরি</string>
+    <string name="tab_commands">কমান্ড</string>
+    <string name="tab_more">আরও</string>
+</resources>
